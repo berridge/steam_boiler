@@ -80,8 +80,8 @@
   <text id="txt-stage-high" x="445" y="416" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="700">HIGH FIRE</text>
 
   
-  <path id="flame-high" d="M 401 427 C 422 448, 428 468, 401 480 C 374 468, 380 448, 401 427 Z" fill="#1f2937" />
-  <path id="flame-low" d="M 401 443 C 413 456, 417 470, 401 480 C 385 470, 389 456, 401 443 Z" fill="#374151" />
+  <path id="flame-high" d="M 401 427 C 422 448, 428 468, 401 480 C 374 468, 380 448, 401 427 Z" fill="#374151" />
+  <path id="flame-low" d="M 401 443 C 413 456, 417 470, 401 480 C 385 470, 389 456, 401 443 Z" fill="#1f2937" />
   <text id="val-burner-state" x="401" y="494" text-anchor="middle" fill="#9ca3af" font-size="11" font-weight="700">BURNER: OFF (0)</text>
 
   
