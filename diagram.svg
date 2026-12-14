@@ -12,13 +12,13 @@
   </defs>
 
   
-  <text x="28" y="36" fill="#f3f4f6" font-size="18" font-weight="700">WEIL-MCLAIN LGB 6-23 — STEAM &amp; TELEMETRY CONTROL SCHEMATIC</text>
+  <text x="28" y="36" fill="#f3f4f6" font-size="18" font-weight="700">WEIL-MCLAIN LGB 6-23 — TWO-STAGE STEAM &amp; TELEMETRY SCHEMATIC</text>
   <text x="28" y="56" fill="#9ca3af" font-size="12">Gateway: dragino-2e0880 | Bucket: lora_data | Controller: steam_controller.py</text>
 
   
   
-  <path id="pipe-steam-riser" d="M 420 230 L 420 110 L 820 110" fill="none" stroke="#4b5563" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-steam)" />
-  <text x="535" y="96" fill="#ff6b4a" font-size="12" font-weight="600">STEAM HEADER / SUPPLY RISER</text>
+  <path id="pipe-steam-riser" d="M 390 220 L 390 110 L 820 110" fill="none" stroke="#4b5563" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-steam)" />
+  <text x="605" y="96" text-anchor="middle" fill="#ff6b4a" font-size="12" font-weight="600">STEAM SUPPLY RISER</text>
 
   
   <rect x="825" y="80" width="240" height="250" rx="10" fill="#181b20" stroke="#374151" stroke-width="2" />
@@ -27,7 +27,7 @@
 
   
   <rect id="box-apt-target" x="845" y="140" width="200" height="62" rx="6" fill="#1f2937" stroke="#4b5563" />
-  <text id="lbl-apt-2nd-coldest" x="945" y="160" text-anchor="middle" fill="#9ca3af" font-size="11">2ND-COLDEST APT (CONTROL)</text>
+  <text x="945" y="160" text-anchor="middle" fill="#9ca3af" font-size="11">2ND-COLDEST APT (CONTROL)</text>
   <text id="val-apt-2nd-coldest" x="945" y="188" text-anchor="middle" fill="#34d399" font-size="22" font-weight="700">--.- °F</text>
 
   
@@ -40,92 +40,108 @@
   <text id="val-burn-runtime" x="945" y="314" text-anchor="middle" fill="#9ca3af" font-size="11">Current Burn: 0.0 min</text>
 
   
-  <path id="pipe-condensate-return" d="M 945 330 L 945 470 L 490 470" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-cond)" />
-  <text x="720" y="456" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="600">CONDENSATE RETURN</text>
+  <path id="pipe-condensate-return" d="M 945 330 L 945 480 L 510 480" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-cond)" />
+  <text x="725" y="466" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="600">CONDENSATE RETURN</text>
 
   
-  <rect id="boiler-shell" x="270" y="230" width="220" height="270" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="3" />
-  <text x="380" y="258" text-anchor="middle" fill="#f9fafb" font-size="15" font-weight="700">WEIL-MCLAIN</text>
-  <text x="380" y="276" text-anchor="middle" fill="#9ca3af" font-size="12">LGB 6-23 Steam Boiler</text>
+  <rect id="boiler-shell" x="260" y="220" width="250" height="295" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="3" />
+  <text x="385" y="246" text-anchor="middle" fill="#f9fafb" font-size="15" font-weight="700">WEIL-MCLAIN</text>
+  <text x="385" y="264" text-anchor="middle" fill="#9ca3af" font-size="12">LGB 6-23 Two-Stage Boiler</text>
 
   
-  <rect x="290" y="295" width="16" height="90" rx="4" fill="#111827" stroke="#6b7280" />
-  <rect x="293" y="335" width="10" height="47" rx="2" fill="#0284c7" />
-  <text x="282" y="345" text-anchor="end" fill="#9ca3af" font-size="10">Sight</text>
-  <text x="282" y="357" text-anchor="end" fill="#9ca3af" font-size="10">Glass</text>
+  <rect x="278" y="282" width="16" height="90" rx="4" fill="#111827" stroke="#6b7280" />
+  <rect x="281" y="322" width="10" height="47" rx="2" fill="#0284c7" />
+  <text x="272" y="330" text-anchor="end" fill="#9ca3af" font-size="9">Sight</text>
+  <text x="272" y="341" text-anchor="end" fill="#9ca3af" font-size="9">Glass</text>
 
   
-  <rect x="322" y="295" width="148" height="68" rx="6" fill="#111827" stroke="#4b5563" />
-  <text x="396" y="315" text-anchor="middle" fill="#d1d5db" font-size="11" font-weight="600">Universal Control System</text>
-  <text x="396" y="332" text-anchor="middle" fill="#9ca3af" font-size="10">2x UTEC 1003-600A</text>
-  <text x="396" y="348" text-anchor="middle" fill="#9ca3af" font-size="10">V8943A1111 / V8944N1061</text>
+  <rect x="308" y="280" width="186" height="86" rx="6" fill="#111827" stroke="#4b5563" />
+  <text x="401" y="298" text-anchor="middle" fill="#d1d5db" font-size="11" font-weight="600">Universal Control &amp; Valves</text>
+  <text x="401" y="313" text-anchor="middle" fill="#9ca3af" font-size="10">2x UTEC 1003-600A</text>
 
   
-  <rect x="315" y="385" width="130" height="95" rx="6" fill="#111827" stroke="#4b5563" />
-  <text x="380" y="403" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="600">GAS BURNER CHAMBER</text>
-  <path id="burner-flame" d="M 380 412 C 396 432, 402 452, 380 465 C 358 452, 364 432, 380 412 Z" fill="#374151" />
-  <text id="val-burner-state" x="380" y="476" text-anchor="middle" fill="#9ca3af" font-size="11" font-weight="700">BURNER: OFF (0)</text>
+  <rect id="badge-valve-low" x="316" y="323" width="82" height="34" rx="4" fill="#1f2937" stroke="#374151" />
+  <text x="357" y="337" text-anchor="middle" fill="#9ca3af" font-size="9" font-weight="700">LOW VALVE</text>
+  <text x="357" y="350" text-anchor="middle" fill="#d1d5db" font-size="9">V8943A1111</text>
+
+  <rect id="badge-valve-high" x="404" y="323" width="82" height="34" rx="4" fill="#1f2937" stroke="#374151" />
+  <text x="445" y="337" text-anchor="middle" fill="#9ca3af" font-size="9" font-weight="700">HIGH VALVE</text>
+  <text x="445" y="350" text-anchor="middle" fill="#d1d5db" font-size="9">V8944N1061</text>
 
   
-  
-  <rect x="520" y="130" width="135" height="52" rx="6" fill="#181b20" stroke="#ff6b4a" stroke-width="1.5" />
-  <text x="587" y="148" text-anchor="middle" fill="#ff6b4a" font-size="10" font-weight="700">STEAM RISER (DS18B20)</text>
-  <text id="val-temp-steam" x="587" y="170" text-anchor="middle" fill="#f9fafb" font-size="16" font-weight="700">--.- °F</text>
+  <rect x="308" y="376" width="186" height="124" rx="6" fill="#111827" stroke="#4b5563" />
+  <text x="401" y="393" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="600">TWO-STAGE GAS BURNER</text>
 
   
-  <rect x="675" y="130" width="135" height="52" rx="6" fill="#181b20" stroke="#fb923c" stroke-width="1.5" />
-  <text x="742" y="148" text-anchor="middle" fill="#fb923c" font-size="10" font-weight="700">HEADER / NEAR-BOILER</text>
-  <text id="val-temp-header" x="742" y="170" text-anchor="middle" fill="#f9fafb" font-size="16" font-weight="700">--.- °F</text>
+  <rect id="badge-stage-low" x="318" y="401" width="78" height="22" rx="4" fill="#1f2937" />
+  <text id="txt-stage-low" x="357" y="416" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="700">LOW FIRE</text>
+
+  <rect id="badge-stage-high" x="406" y="401" width="78" height="22" rx="4" fill="#1f2937" />
+  <text id="txt-stage-high" x="445" y="416" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="700">HIGH FIRE</text>
 
   
-  <rect x="650" y="490" width="150" height="52" rx="6" fill="#181b20" stroke="#38bdf8" stroke-width="1.5" />
-  <text x="725" y="508" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700">CONDENSATE (DS18B20)</text>
-  <text id="val-temp-condensate" x="725" y="530" text-anchor="middle" fill="#f9fafb" font-size="16" font-weight="700">--.- °F</text>
-
-  
-  <path d="M 330 230 L 330 155 L 245 155" fill="none" stroke="#9ca3af" stroke-width="4" />
-  <rect x="28" y="80" width="215" height="145" rx="8" fill="#181b20" stroke="#f59e0b" stroke-width="1.5" />
-  <text x="135" y="102" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="700">PRESSURE &amp; VAPORSTAT</text>
-  <text x="135" y="118" text-anchor="middle" fill="#9ca3af" font-size="10">L408J1009 / L408J1017 + 0-1 PSI</text>
-  <text id="val-pressure-psi" x="135" y="156" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="700">0.00 psi</text>
-  <rect id="badge-vaporstat" x="55" y="172" width="160" height="24" rx="4" fill="#064e3b" />
-  <text id="val-vaporstat-state" x="135" y="188" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">VAPORSTAT: CLOSED (OK)</text>
+  <path id="flame-high" d="M 401 427 C 422 448, 428 468, 401 480 C 374 468, 380 448, 401 427 Z" fill="#1f2937" />
+  <path id="flame-low" d="M 401 443 C 413 456, 417 470, 401 480 C 385 470, 389 456, 401 443 Z" fill="#374151" />
+  <text id="val-burner-state" x="401" y="494" text-anchor="middle" fill="#9ca3af" font-size="11" font-weight="700">BURNER: OFF (0)</text>
 
   
   
-  <rect id="box-lt22222" x="28" y="265" width="215" height="145" rx="8" fill="#181b20" stroke="#a78bfa" stroke-width="1.5" />
-  <text x="135" y="287" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="700">DRAGINO LT-22222-L</text>
-  <text x="135" y="303" text-anchor="middle" fill="#9ca3af" font-size="10">LoRaWAN Call-for-Heat Relay (RO1)</text>
-
-  <rect id="badge-ro1-logical" x="43" y="314" width="185" height="24" rx="4" fill="#1f2937" />
-  <text id="val-ro1-logical" x="135" y="330" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="600">Logical RO1: OPEN</text>
-
-  <rect id="badge-ro1-actual" x="43" y="344" width="185" height="24" rx="4" fill="#1f2937" />
-  <text id="val-ro1-actual" x="135" y="360" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="600">Actual RO1: OPEN</text>
-
-  <rect id="badge-desync" x="43" y="374" width="185" height="24" rx="4" fill="#064e3b" />
-  <text id="val-desync-status" x="135" y="390" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">SYNC: OK</text>
+  <rect x="525" y="132" width="160" height="54" rx="6" fill="#181b20" stroke="#ff6b4a" stroke-width="1.5" />
+  <text x="605" y="150" text-anchor="middle" fill="#ff6b4a" font-size="10" font-weight="700">STEAM RISER (temp_steam)</text>
+  <text id="val-temp-steam" x="605" y="173" text-anchor="middle" fill="#f9fafb" font-size="17" font-weight="700">--.- °F</text>
 
   
-  <path id="wire-lt-call" d="M 243 335 L 322 335" fill="none" stroke="#a78bfa" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#arrow-ctrl)" />
+  <rect x="650" y="500" width="160" height="54" rx="6" fill="#181b20" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="730" y="518" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="700">CONDENSATE (temp_cond)</text>
+  <text id="val-temp-condensate" x="730" y="541" text-anchor="middle" fill="#f9fafb" font-size="17" font-weight="700">--.- °F</text>
 
   
-  <rect id="box-shelly-uni" x="28" y="435" width="215" height="125" rx="8" fill="#181b20" stroke="#34d399" stroke-width="1.5" />
-  <text x="135" y="457" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">SHELLY PLUS UNI</text>
-  <text x="135" y="473" text-anchor="middle" fill="#9ca3af" font-size="10">shelly/boiler/telemetry (MQTT)</text>
-
-  <rect id="badge-shelly-input0" x="43" y="486" width="185" height="28" rx="4" fill="#1f2937" />
-  <text id="val-shelly-firing" x="135" y="505" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">input:0 (relay_state): 0</text>
-  <text id="val-shelly-adc" x="135" y="538" text-anchor="middle" fill="#9ca3af" font-size="11">0-5V Transducer ADC: 0.00 V</text>
+  <path d="M 320 220 L 320 145 L 245 145" fill="none" stroke="#9ca3af" stroke-width="4" />
+  <rect x="28" y="80" width="215" height="130" rx="8" fill="#181b20" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="135" y="104" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="700">VAPORSTAT LIMITS</text>
+  <text x="135" y="122" text-anchor="middle" fill="#9ca3af" font-size="10">Honeywell L408J1009 / L408J1017</text>
+  <text x="135" y="138" text-anchor="middle" fill="#9ca3af" font-size="10">Siphon Mechanical High-Fire Cutout</text>
+  <rect id="badge-vaporstat" x="45" y="156" width="180" height="28" rx="4" fill="#064e3b" />
+  <text id="val-vaporstat-state" x="135" y="175" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">LIMIT CIRCUIT: PERMISSIVE</text>
 
   
-  <path id="wire-shelly-sense" d="M 315 445 L 243 445" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrow-ctrl)" />
+  
+  <rect id="box-lt22222" x="28" y="245" width="215" height="145" rx="8" fill="#181b20" stroke="#a78bfa" stroke-width="1.5" />
+  <text x="135" y="267" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="700">DRAGINO LT-22222-L</text>
+  <text x="135" y="283" text-anchor="middle" fill="#9ca3af" font-size="10">LoRaWAN Call-for-Heat Relay (RO1)</text>
+
+  <rect id="badge-ro1-logical" x="43" y="294" width="185" height="24" rx="4" fill="#1f2937" />
+  <text id="val-ro1-logical" x="135" y="310" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="600">Logical RO1: OPEN</text>
+
+  <rect id="badge-ro1-actual" x="43" y="324" width="185" height="24" rx="4" fill="#1f2937" />
+  <text id="val-ro1-actual" x="135" y="340" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="600">Actual RO1: OPEN</text>
+
+  <rect id="badge-desync" x="43" y="354" width="185" height="24" rx="4" fill="#064e3b" />
+  <text id="val-desync-status" x="135" y="370" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">SYNC: OK</text>
+
+  
+  <path id="wire-lt-call" d="M 243 320 L 308 320" fill="none" stroke="#a78bfa" stroke-width="3" stroke-dasharray="6,4" marker-end="url(#arrow-ctrl)" />
+
+  
+  <rect id="box-shelly-uni" x="28" y="415" width="215" height="145" rx="8" fill="#181b20" stroke="#34d399" stroke-width="1.5" />
+  <text x="135" y="437" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">SHELLY PLUS UNI</text>
+  <text x="135" y="453" text-anchor="middle" fill="#9ca3af" font-size="10">shelly/boiler/telemetry (MQTT)</text>
+
+  <rect id="badge-shelly-input0" x="43" y="466" width="185" height="28" rx="4" fill="#1f2937" />
+  <text id="val-shelly-firing" x="135" y="485" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="700">IN1 (relay_state): 0</text>
+
+  <rect id="badge-shelly-input1" x="43" y="502" width="185" height="28" rx="4" fill="#1f2937" />
+  <text id="val-shelly-highfire" x="135" y="521" text-anchor="middle" fill="#e5e7eb" font-size="11" font-weight="700">IN2 (high_fire_state): 0</text>
+
+  
+  <path id="wire-shelly-sense" d="M 308 445 L 243 445" fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrow-ctrl)" />
 
   
   <rect x="28" y="585" width="1037" height="48" rx="6" fill="#181b20" stroke="#374151" />
-  <circle cx="52" cy="609" r="6" fill="#ff6b4a" /><text x="66" y="613" fill="#d1d5db" font-size="11">Steam Supply</text>
-  <circle cx="170" cy="609" r="6" fill="#38bdf8" /><text x="184" y="613" fill="#d1d5db" font-size="11">Condensate Return</text>
-  <circle cx="320" cy="609" r="6" fill="#a78bfa" /><text x="334" y="613" fill="#d1d5db" font-size="11">LoRaWAN Control (LT-22222-L)</text>
-  <circle cx="535" cy="609" r="6" fill="#34d399" /><text x="549" y="613" fill="#d1d5db" font-size="11">Shelly Sense / Target OK</text>
-  <circle cx="725" cy="609" r="6" fill="#ef4444" /><text x="739" y="613" fill="#d1d5db" font-size="11">Desync / Limit Alert</text>
+  <circle cx="52" cy="609" r="6" fill="#f59e0b" /><text x="66" y="613" fill="#d1d5db" font-size="11">Low Fire Stage</text>
+  <circle cx="170" cy="609" r="6" fill="#ff6b4a" /><text x="184" y="613" fill="#d1d5db" font-size="11">High Fire / Steam Supply</text>
+  <circle cx="340" cy="609" r="6" fill="#38bdf8" /><text x="354" y="613" fill="#d1d5db" font-size="11">Condensate Return</text>
+  <circle cx="490" cy="609" r="6" fill="#a78bfa" /><text x="504" y="613" fill="#d1d5db" font-size="11">LoRaWAN Control (LT-22222-L)</text>
+  <circle cx="695" cy="609" r="6" fill="#34d399" /><text x="709" y="613" fill="#d1d5db" font-size="11">Shelly RIBU1C Sense / Target OK</text>
+  <circle cx="905" cy="609" r="6" fill="#ef4444" /><text x="919" y="613" fill="#d1d5db" font-size="11">Desync / Cutoff Alert</text>
 </svg>
